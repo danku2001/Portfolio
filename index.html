@@ -1,215 +1,46 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Dan Kuenkas portfolio - software development, backend, full-stack, data, and AI security projects." />
-  <meta property="og:title" content="Dan Kuenkas | Software Portfolio" />
-  <meta property="og:description" content="Computer Science graduate and junior web developer working on business systems and integrations." />
-  <meta property="og:url" content="https://danku2001.github.io/Portfolio/" />
-  <meta property="og:image" content="https://danku2001.github.io/Portfolio/og-preview.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <title>Dan Kuenkas | Software Portfolio</title>
-  <link rel="stylesheet" href="styles.css?v=23" />
-</head>
-<body data-page="home">
-  <div class="loader" id="loader">
-    <span>DK</span>
-    <p>Powering up</p>
-  </div>
-
-  <div class="cursor-ring" id="cursorRing"></div>
-  <div class="scroll-progress" id="scrollProgress"></div>
-
-  <div class="background">
-    <div class="bg-grid"></div>
-    <div class="bg-scan"></div>
-    <div class="bg-orb orb-a"></div>
-    <div class="bg-orb orb-b"></div>
-  </div>
-
-  <header class="topbar">
-    <a class="brand" href="#top">
-      <span>DK</span>
-      <strong>Dan Kuenkas</strong>
-    </a>
-
-    <nav class="quick-nav">
-      <a href="#projects">Work</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </nav>
-
-    <div class="top-actions">
-      <a class="hire-btn" href="mailto:danku2001@gmail.com?subject=Software%20Development%20Opportunity&body=Hi%20Dan%2C%20I%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect.">Hire me</a>
-      <button class="menu-btn" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuOverlay">
-        <span></span>
-        Menu
-      </button>
-    </div>
-  </header>
-
-  <div class="menu-overlay" id="menuOverlay">
-    <div class="menu-shell">
-      <div class="menu-top">
-        <span>Navigation</span>
-        <button id="menuClose" type="button">Close</button>
-      </div>
-      <nav class="menu-list">
-        <a href="#top"><span>01</span> Home</a>
-        <a href="#projects"><span>02</span> Work</a>
-        <a href="#about"><span>03</span> About</a>
-        <a href="#experience"><span>04</span> Experience</a>
-        <a href="#skills"><span>05</span> Skills</a>
-        
-        <a href="#contact"><span>06</span> Contact</a>
-      </nav>
-      <div class="menu-footer">
-        <a href="https://github.com/danku2001" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/dan-kuenkas-b74833318/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="mailto:danku2001@gmail.com">Email</a>
-      </div>
-    </div>
-  </div>
-
-  <main id="top">
-    <section class="hero power-scene">
-      <div class="hero-copy">
-        <p class="eyebrow reveal">B.Sc. Computer Science · Junior Web Developer</p>
-        <h1 class="mega-title reveal delay-1">I build software that connects business needs with technology.</h1>
-        <p class="hero-text reveal delay-2">
-          Computer Science graduate from HIT and Junior Web Developer at 2All. I work on business workflows, web applications, database integrations and functional testing, with previous experience in production monitoring.
-        </p>
-
-        <div class="hero-proof reveal delay-3">
-          <span>B.Sc. Computer Science</span>
-          <span>Web Development</span>
-          <span>APIs + Databases</span>
-          <span>AI Security</span>
-        </div>
-
-        <div class="hero-actions reveal delay-3">
-          <a class="main-cta" href="#projects">See projects</a>
-          
-          <a class="ghost-cta" href="https://github.com/danku2001" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
-      </div>
-
-      <div class="hero-art reveal delay-2">
-        <div class="portrait-panel premium-portrait" aria-label="Stylized line portrait with cursor-following eyes">
-          <div class="portrait-halo"></div>
-
-          <svg class="line-portrait" viewBox="0 0 420 520" role="img" aria-label="Stylized line portrait">
-            <defs>
-              <linearGradient id="strokeRed" x1="0" x2="1" y1="0" y2="1">
-                <stop offset="0%" stop-color="#ffffff"/>
-                <stop offset="46%" stop-color="#ff7583"/>
-                <stop offset="100%" stop-color="#e11d2e"/>
-              </linearGradient>
-              <linearGradient id="faceGlow" x1="0" x2="1" y1="0" y2="1">
-                <stop offset="0%" stop-color="rgba(255,255,255,0.18)"/>
-                <stop offset="100%" stop-color="rgba(225,29,46,0.05)"/>
-              </linearGradient>
-            </defs>
-
-            <path class="p-line soft" d="M70 438c32-78 86-114 145-114 65 0 116 42 139 114" />
-            <path class="face-fill" d="M116 211c-6-75 32-128 94-128 64 0 105 51 101 129-4 80-43 139-99 139-58 0-91-60-96-140z" />
-            <path class="p-line" d="M116 211c-6-75 32-128 94-128 64 0 105 51 101 129-4 80-43 139-99 139-58 0-91-60-96-140z" />
-
-            <path class="hair-fill" d="M108 162c13-61 61-96 125-91 50 4 87 28 102 76-24-15-45-18-68-10-31 11-62 5-93 8-24 2-45 8-66 17z" />
-            <path class="p-line heavy" d="M112 165c22-63 65-92 123-89 49 3 83 27 99 70" />
-
-            <path class="p-line brow" d="M140 184c24-11 50-11 72-2" />
-            <path class="p-line brow" d="M235 183c23-9 50-8 69 5" />
-
-            <path class="p-line glasses" d="M133 199h74c8 0 14 6 14 14v18c0 8-6 14-14 14h-74c-8 0-14-6-14-14v-18c0-8 6-14 14-14z" />
-            <path class="p-line glasses" d="M235 199h68c8 0 14 6 14 14v18c0 8-6 14-14 14h-68c-8 0-14-6-14-14v-18c0-8 6-14 14-14z" />
-            <path class="p-line glasses" d="M221 221h14" />
-
-            <circle class="eye-white" cx="171" cy="223" r="14" />
-            <circle class="eye-white" cx="271" cy="223" r="14" />
-            <circle class="pupil" data-origin-x="171" data-origin-y="223" cx="171" cy="223" r="5.4" />
-            <circle class="pupil" data-origin-x="271" data-origin-y="223" cx="271" cy="223" r="5.4" />
-
-            <path class="p-line" d="M214 238c-8 27 2 43 24 47" />
-            <path class="p-line smile" d="M176 305c28 24 67 24 96 0" />
-            <path class="p-line beard" d="M142 277c18 58 47 88 82 88 40 0 73-32 90-88" />
-            <path class="p-line beard-soft" d="M156 319c38 28 92 28 134-2" />
-
-            <path class="p-line shirt" d="M122 430c30-42 61-62 93-62 38 0 76 21 105 62" />
-            <path class="p-line shirt" d="M180 370l35 74 38-74" />
-            <path class="p-line accent" d="M64 474h292" />
-            <path class="p-line accent" d="M84 489h250" />
-          </svg>
-        </div>
-      </div>
-
-      <a class="scroll-hint" href="#projects">
-        <span></span>
-        Scroll
-      </a>
-    </section>
-
-    <section class="ticker">
-      <div class="ticker-track">
-        <span>JavaScript</span><span>ASP.NET</span><span>SQL Server</span><span>REST APIs</span><span>JSON</span><span>Python</span><span>Node.js</span><span>React</span><span>AWS IAM</span>
-        <span>JavaScript</span><span>ASP.NET</span><span>SQL Server</span><span>REST APIs</span><span>JSON</span><span>Python</span><span>Node.js</span><span>React</span><span>AWS IAM</span>
-      </div>
-    </section>
-
-    <section class="section projects" id="projects">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Dan Kuenkas | Computer Science graduate and Junior Web Developer"><meta name="theme-color" content="#090a13"><title>Dan Kuenkas | Software Portfolio</title><link rel="stylesheet" href="experience.css?v=20261130"></head><body><a class="skip" href="#projects">Skip to work</a><div class="progress" aria-hidden="true"></div><header><a class="brand" href="#top"><b>DK<span>.</span></b><span>Dan Kuenkas</span></a><nav aria-label="Main navigation"><a href="#projects">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a></nav><a class="nav-contact" href="#contact">Let's talk ↗</a></header><main id="top"><section class="intro"><div class="intro-copy"><p class="eyebrow"><i></i> COMPUTER SCIENCE GRADUATE / WEB DEVELOPER</p><h1>Building<br>what <em>works.</em></h1><p class="lead">I'm Dan, a Junior Web Developer at 2All. I connect business requirements with web applications, integrations and data.</p><div class="hero-actions"><a class="main-cta" href="#projects">Explore my work ↓</a><a class="ghost-cta" href="https://github.com/danku2001">GitHub ↗</a></div></div><div class="visual" aria-hidden="true"><div class="orb"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="core">DK<span>.</span></div></div><div class="float f1"><i></i> SYSTEMS / ONLINE</div><div class="float f2">01 / WEB DEVELOPMENT</div><div class="float f3">SQL · API · JSON</div></div><div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div></section><div class="strip"><span>WEB DEVELOPMENT</span><b>✳</b><span>INTEGRATIONS</span><b>✳</b><span>DATA & SYSTEMS</span><b>✳</b><span>AI SECURITY</span></div><section class="section projects" id="projects">
       <div class="section-heading reveal">
         <p class="eyebrow">01 / Selected Work</p>
-        <h2>Selected software projects.</h2>
+        <h2>Ideas turned into systems.</h2>
       </div>
 
-      <div class="project-grid">
-<a class="project-card featured reveal magnetic-card" href="projects/iam-policy-agent.html">
-          <span>01</span>
+      <div class="project-grid"><a class="project-card featured reveal magnetic-card" href="projects/iam-policy-agent.html">
+          <div class="project-art art-0" aria-hidden="true"><span class="art-orbit"></span><span class="art-symbol">{ }</span><small>IAM / SECURITY</small></div><span>01</span>
           <h3>IAM Policy Security Review Agent</h3>
           <p>Multi-agent AI system for AWS IAM policy review and remediation.</p>
           <b>AI Security</b>
-        </a>
-<a class="project-card featured reveal delay-1 magnetic-card" href="projects/memory.html">
-          <span>02</span><h3>Memory Security Simulation</h3><p>Operating systems simulation comparing deterministic and randomized page replacement strategies.</p><b>Operating Systems</b></a>
-<a class="project-card featured reveal delay-2 magnetic-card" href="projects/campus.html">
-          <span>03</span>
+        </a><a class="project-card featured reveal delay-1 magnetic-card" href="projects/memory.html">
+          <div class="project-art art-1" aria-hidden="true"><span class="art-orbit"></span><span class="art-symbol">01</span><small>MEMORY / OS</small></div><span>02</span><h3>Memory Security Simulation</h3><p>Operating systems simulation comparing deterministic and randomized page replacement strategies.</p><b>Operating Systems</b></a><a class="project-card featured reveal delay-2 magnetic-card" href="projects/campus.html">
+          <div class="project-art art-2" aria-hidden="true"><span class="art-orbit"></span><span class="art-symbol">↗</span><small>SYSTEM / API</small></div><span>03</span>
           <h3>Campus Sensors & Shading System</h3>
           <p>Full-stack smart-campus platform with sensors, API, and database logic.</p>
           <b>Full Stack</b>
-        </a>
-<a class="project-card reveal delay-1 magnetic-card" href="projects/genai.html">
-          <span>04</span>
+        </a><a class="project-card reveal delay-1 magnetic-card" href="projects/genai.html">
+          <div class="project-art art-3" aria-hidden="true"><span class="art-orbit"></span><span class="art-symbol">◉</span><small>VISION / ML</small></div><span>04</span>
           <h3>HelmetGuard</h3>
           <p>Computer vision project for construction-site helmet safety classification.</p>
           <b>Computer Vision</b>
-        </a>
-<a class="project-card reveal magnetic-card" href="projects/store.html">
-          <span>05</span>
+        </a><a class="project-card reveal magnetic-card" href="projects/store.html">
+          <div class="project-art art-4" aria-hidden="true"><span class="art-orbit"></span><span class="art-symbol">⌘</span><small>JAVA / NETWORK</small></div><span>05</span>
           <h3>Store Network System</h3>
           <p>Java client-server system with sockets, threads, roles, and inventory.</p>
           <b>Java</b>
-        </a>
-<a class="project-card reveal delay-1 magnetic-card" href="projects/cost-manager.html">
-          <span>06</span>
+        </a><a class="project-card reveal delay-1 magnetic-card" href="projects/cost-manager.html">
+          <div class="project-art art-5" aria-hidden="true"><span class="art-orbit"></span><span class="art-symbol">$</span><small>DATA / API</small></div><span>06</span>
           <h3>Cost Manager API</h3>
           <p>Backend expense-management API with MongoDB, logging, and tests.</p>
           <b>Backend</b>
-        </a>
-<a class="project-card reveal delay-2 magnetic-card" href="projects/connect4.html">
-          <span>07</span>
+        </a><a class="project-card reveal delay-2 magnetic-card" href="projects/connect4.html">
+          <div class="project-art art-6" aria-hidden="true"><span class="art-orbit"></span><span class="art-symbol">⊞</span><small>GAME / LOGIC</small></div><span>07</span>
           <h3>Connect Four Game</h3>
           <p>Two-player client-server game with room flow and win detection.</p>
           <b>Game Logic</b>
-        </a>
-<a class="project-card reveal magnetic-card" href="projects/titanic.html">
-          <span>08</span>
+        </a><a class="project-card reveal magnetic-card" href="projects/titanic.html">
+          <div class="project-art art-7" aria-hidden="true"><span class="art-orbit"></span><span class="art-symbol">∿</span><small>DATA / ML</small></div><span>08</span>
           <h3>Titanic ML Pipeline</h3>
           <p>Supervised learning workflow with preprocessing and evaluation.</p>
           <b>ML</b>
-        </a>
-</div>
-    </section>
+        </a></div></section>
 
     <section class="section split" id="about">
       <div class="section-heading reveal">
@@ -237,7 +68,7 @@
     <section class="section" id="experience">
       <div class="section-heading reveal">
         <p class="eyebrow">03 / Experience</p>
-        <h2>Production awareness, used for development.</h2>
+        <h2>From monitoring to building.</h2>
       </div>
 
       <div class="timeline reveal delay-1">
@@ -296,31 +127,4 @@
         </div>
       </div>
     </section>
-  </main>
-
-  <footer class="footer">
-    <span>© <span id="year"></span> Dan Kuenkas</span>
-    <div class="footer-actions">
-      <button class="egg-trigger visible-egg" id="eggTrigger" type="button" aria-label="Open hidden challenge">
-        <span></span>
-        Hidden challenge
-      </button>
-      <a href="#top">Back to top</a>
-    </div>
-  </footer>
-
-  <div class="egg-panel" id="eggPanel" aria-hidden="true">
-    <div class="egg-card">
-      <p class="eyebrow">Hidden challenge unlocked</p>
-      <h2>Think you can beat DanBot?</h2>
-      <p>A tiny game is hidden inside the portfolio. Win and the screen lights up.</p>
-      <div class="egg-actions">
-        <a class="main-cta" href="play.html">Play the challenge</a>
-        <button class="ghost-cta" id="eggClose" type="button">Not now</button>
-      </div>
-    </div>
-  </div>
-
-  <script src="script.js?v=23"></script>
-</body>
-</html>
+  </main><footer><span>© 2026 Dan Kuenkas</span><a href="play.html">Play DanBot ↗</a><a href="#top">Back to top ↑</a></footer><script src="experience.js?v=20261130" defer></script></body></html>
