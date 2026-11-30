@@ -1634,3 +1634,14 @@ body[data-page="play"] .magnetic-card {
     width: min(88%, 320px);
   }
 }
+
+/* Career refresh: readability, responsive layout and keyboard access */
+body[data-page="home"] .mega-title {font-size:clamp(42px,5.7vw,82px);line-height:1.04;letter-spacing:-.055em;overflow-wrap:anywhere}
+body[data-page="home"] .hero-text {font-size:clamp(16px,1.5vw,20px);line-height:1.7;color:#dedee3}
+.project-card h3 {line-height:1.12;letter-spacing:-.045em}
+.project-card p,.timeline li,.skills-grid p {line-height:1.65}
+.project-card.featured {border-color:rgba(255,90,105,.45);background:linear-gradient(145deg,rgba(217,22,42,.14),rgba(255,255,255,.045))}
+.project-card:focus-visible,a:focus-visible,button:focus-visible {outline:3px solid #ff7583;outline-offset:5px}
+section[id] {scroll-margin-top:110px}
+@media(max-width:680px){body[data-page="home"] .mega-title{font-size:clamp(38px,10vw,58px)} .hero{gap:28px}.portrait-panel{min-height:300px}.project-card{min-height:220px}.footer-actions{flex-wrap:wrap}.hero-proof span{font-size:10px}.timeline article{overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1!important;transform:none!important}.cursor-ring{display:none!important}.ticker-track{animation:none!important}.loader{display:none!important}}

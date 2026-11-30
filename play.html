@@ -8,7 +8,7 @@
   <meta property="og:description" content="Play tic-tac-toe against DanBot." />
   <meta property="og:image" content="https://danku2001.github.io/Portfolio/og-preview.png" />
   <title>Let’s Play | Dan Kuenkas</title>
-  <link rel="stylesheet" href="styles.css?v=22" />
+  <link rel="stylesheet" href="styles.css?v=23" />
 </head>
 <body data-page="play">
   <canvas class="confetti-canvas" id="confettiCanvas"></canvas>
@@ -59,18 +59,18 @@
           <div><span>Draws</span><strong id="drawScore">0</strong></div>
         </div>
 
-        <div class="game-status" id="gameStatus">Your move. Make it count.</div>
+        <div class="game-status" id="gameStatus" role="status">Your move. Make it count.</div>
 
         <div class="board" id="board" aria-label="Tic-tac-toe board">
-          <button class="cell" data-cell="0" type="button"></button>
-          <button class="cell" data-cell="1" type="button"></button>
-          <button class="cell" data-cell="2" type="button"></button>
-          <button class="cell" data-cell="3" type="button"></button>
-          <button class="cell" data-cell="4" type="button"></button>
-          <button class="cell" data-cell="5" type="button"></button>
-          <button class="cell" data-cell="6" type="button"></button>
-          <button class="cell" data-cell="7" type="button"></button>
-          <button class="cell" data-cell="8" type="button"></button>
+          <button class="cell" data-cell="0" aria-label="Cell 1" type="button"></button>
+          <button class="cell" data-cell="1" aria-label="Cell 2" type="button"></button>
+          <button class="cell" data-cell="2" aria-label="Cell 3" type="button"></button>
+          <button class="cell" data-cell="3" aria-label="Cell 4" type="button"></button>
+          <button class="cell" data-cell="4" aria-label="Cell 5" type="button"></button>
+          <button class="cell" data-cell="5" aria-label="Cell 6" type="button"></button>
+          <button class="cell" data-cell="6" aria-label="Cell 7" type="button"></button>
+          <button class="cell" data-cell="7" aria-label="Cell 8" type="button"></button>
+          <button class="cell" data-cell="8" aria-label="Cell 9" type="button"></button>
         </div>
 
         <div class="game-message" id="gameMessage">
@@ -80,6 +80,6 @@
     </section>
   </main>
 
-  <script src="script.js?v=22"></script>
+  <script src="script.js?v=23"></script>
 </body>
 </html>
