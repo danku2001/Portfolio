@@ -1,39 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Connect Four Client-Server Game project by Dan Kuenkas." />
-  <meta property="og:title" content="Connect Four Client-Server Game | Dan Kuenkas" />
-  <meta property="og:description" content="Connect Four Client-Server Game project by Dan Kuenkas." />
-  <meta property="og:image" content="https://danku2001.github.io/Portfolio/og-preview.png" />
-  <title>Connect Four Client-Server Game | Dan Kuenkas</title>
-  <link rel="stylesheet" href="../styles.css?v=22" />
-</head>
-<body>
-  <div class="cursor-ring" id="cursorRing"></div>
-  <div class="scroll-progress" id="scrollProgress"></div>
-
-  <div class="background">
-    <div class="bg-grid"></div>
-    <div class="bg-scan"></div>
-    <div class="bg-orb orb-a"></div>
-    <div class="bg-orb orb-b"></div>
-  </div>
-
-  <header class="topbar">
-    <a class="brand" href="../index.html#top">
-      <span class="brand-mark">DK</span>
-      <strong>Dan Kuenkas</strong>
-    </a>
-
-    <div class="top-actions">
-      <a class="hire-button" href="mailto:danku2001@gmail.com?subject=Software%20Development%20Opportunity&body=Hi%20Dan%2C%20I%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect.">Hire me</a>
-      <a class="hire-button small-dark" href="../index.html#projects">Back</a>
-    </div>
-  </header>
-
-  <main>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10090c"><title>Connect Four Client-Server Game | Dan Kuenkas</title><link rel="stylesheet" href="../experience.css?v=20261130-case"></head><body><div class="progress" aria-hidden="true"></div><header><a class="brand" href="../index.html"><b>DK<span>.</span></b><span>Dan Kuenkas</span></a><a class="nav-social" href="../index.html#projects">← All projects</a><a class="nav-contact" href="../index.html#contact">Contact ↗</a></header><main class="case-main"><p class="eyebrow">CASE STUDY / 07 OF 08</p>
     <section class="project-hero">
       <p class="eyebrow reveal">Game Logic · Node.js · MySQL</p>
       <h1 class="reveal delay-1">Connect Four Client-Server Game</h1>
@@ -47,14 +12,45 @@
         <span>MySQL</span>
       </div>
 
-      <div class="page-actions reveal delay-3">
-        <a class="primary-action" href="../index.html#projects">Back to work</a>
-        <a class="secondary-action" href="https://github.com/danku2001/four-in-a-row" target="_blank" rel="noopener noreferrer">Open GitHub</a>
+      <div class="hero-actions">
+        <a class="main-cta" href="../index.html#projects">Back to work</a>
+        <a class="ghost-cta" href="https://github.com/danku2001/four-in-a-row" target="_blank" rel="noopener noreferrer">Open GitHub</a>
       </div>
     </section>
 
     <section class="case-layout">
-      <aside class="case-card reveal magnetic-card">
+      
+
+      <div class="case-content">
+        <article class="case-card reveal">
+          <h2>Problem / Goal</h2>
+          <p>The project implements a two-player Connect Four game where one player creates a room and another joins using a code. The goal was to practice client-server thinking, game state, and turn-based logic.</p>
+        </article>
+        <article class="case-card reveal">
+          <h2>Key Features</h2>
+          <ul>
+            <li>Room creation with a game code.</li>
+            <li>Two-player joining flow.</li>
+            <li>Turn management.</li>
+            <li>Server-side game-state handling.</li>
+            <li>Win and draw detection.</li>
+            <li>Client, server, and database separation.</li>
+          </ul>
+        </article>
+        <article class="case-card reveal">
+          <h2>Technical Highlights</h2>
+          <ul>
+            <li>Implemented core game logic in JavaScript.</li>
+            <li>Used Node.js for backend game flow.</li>
+            <li>Used MySQL for persistent game-related data.</li>
+            <li>Practiced synchronization between client actions and server state.</li>
+          </ul>
+        </article>
+        <article class="case-card reveal">
+          <h2>What I Learned</h2>
+          <p>This project helped me understand how to structure interactive game logic, manage state, and connect a simple frontend to backend and database layers.</p>
+        </article>
+      </div><aside class="quick-facts">
         <h2>Quick facts</h2>
         <div class="fact-list">
           <div class="fact">
@@ -74,46 +70,4 @@
             <span>Public GitHub project</span>
           </div>
         </div>
-      </aside>
-
-      <div class="case-stack">
-        <article class="case-card reveal magnetic-card">
-          <h2>Problem / Goal</h2>
-          <p>The project implements a two-player Connect Four game where one player creates a room and another joins using a code. The goal was to practice client-server thinking, game state, and turn-based logic.</p>
-        </article>
-        <article class="case-card reveal magnetic-card">
-          <h2>Key Features</h2>
-          <ul>
-            <li>Room creation with a game code.</li>
-            <li>Two-player joining flow.</li>
-            <li>Turn management.</li>
-            <li>Server-side game-state handling.</li>
-            <li>Win and draw detection.</li>
-            <li>Client, server, and database separation.</li>
-          </ul>
-        </article>
-        <article class="case-card reveal magnetic-card">
-          <h2>Technical Highlights</h2>
-          <ul>
-            <li>Implemented core game logic in JavaScript.</li>
-            <li>Used Node.js for backend game flow.</li>
-            <li>Used MySQL for persistent game-related data.</li>
-            <li>Practiced synchronization between client actions and server state.</li>
-          </ul>
-        </article>
-        <article class="case-card reveal magnetic-card">
-          <h2>What I Learned</h2>
-          <p>This project helped me understand how to structure interactive game logic, manage state, and connect a simple frontend to backend and database layers.</p>
-        </article>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <span>© <span id="year"></span> Dan Kuenkas</span>
-    <a href="../index.html#projects">Back to work</a>
-  </footer>
-
-  <script src="../script.js?v=22"></script>
-</body>
-</html>
+      </aside></section><a class="next-project" href="titanic.html"><small>NEXT PROJECT / 08</small><h2>Titanic ML Pipeline ↗</h2></a></main><footer><span>© 2026 Dan Kuenkas</span><a href="../index.html#projects">All projects</a></footer><script src="../experience.js?v=20261130-story" defer></script></body></html>
