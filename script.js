@@ -62,16 +62,16 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") closeMenu();
 });
 
-const revealObserver = new IntersectionObserver(
+const revealObserver = typeof IntersectionObserver !== "undefined" ? new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
-      entry.target.classList.toggle("is-visible", entry.isIntersecting);
+      if (entry.isIntersecting) { entry.target.classList.add("is-visible"); revealObserver.unobserve(entry.target); }
     });
   },
-  { threshold: 0.16, rootMargin: "0px 0px -60px 0px" }
-);
+  { threshold: 0.08, rootMargin: "0px" }
+) : null;
 
-document.querySelectorAll(".reveal").forEach((item) => revealObserver.observe(item));
+document.querySelectorAll(".reveal").forEach((item) => revealObserver ? revealObserver.observe(item) : item.classList.add("is-visible"));
 
 window.addEventListener("pointermove", (event) => {
   if (cursorRing) {
@@ -104,7 +104,7 @@ document.querySelectorAll("a, button, .magnetic-card").forEach((el) => {
   });
 });
 
-if (document.body.dataset.page !== "play") {
+if (document.body.dataset.page !== "play" && window.matchMedia("(hover: hover) and (prefers-reduced-motion: no-preference)").matches) {
   document.querySelectorAll(".magnetic-card").forEach((card) => {
     card.addEventListener("pointermove", (event) => {
       const rect = card.getBoundingClientRect();
@@ -155,6 +155,8 @@ const confettiCanvas = document.getElementById("confettiCanvas");
 
 let board = Array(9).fill("");
 let gameOver = false;
+let botTimer = null;
+let botPending = false;
 let scores = { player: 0, bot: 0, draw: 0 };
 
 const wins = [
@@ -172,7 +174,7 @@ if (boardElement) {
 }
 
 function handlePlayerMove(index) {
-  if (gameOver || board[index]) return;
+  if (gameOver || botPending || board[index]) return;
 
   placeMove(index, "X");
   const result = checkGame();
@@ -183,10 +185,14 @@ function handlePlayerMove(index) {
   }
 
   gameStatus.textContent = "DanBot is thinking...";
-  setTimeout(botMove, 420);
+  botPending = true;
+  cells.forEach(cell => cell.disabled = true);
+  botTimer = setTimeout(botMove, 420);
 }
 
 function botMove() {
+  botTimer = null;
+  botPending = false;
   if (gameOver) return;
 
   const index = chooseBotMove();
@@ -198,6 +204,7 @@ function botMove() {
     return;
   }
 
+  cells.forEach((cell, i) => cell.disabled = Boolean(board[i]));
   gameStatus.textContent = "Your move. Make it count.";
   gameMessage.innerHTML = "<span>Tip:</span> try blocking the next threat.";
 }
@@ -287,6 +294,9 @@ function updateScore() {
 }
 
 function resetBoard() {
+  clearTimeout(botTimer);
+  botTimer = null;
+  botPending = false;
   board = Array(9).fill("");
   gameOver = false;
   cells.forEach((cell) => {
@@ -300,7 +310,7 @@ function resetBoard() {
 }
 
 function fireConfetti() {
-  if (!confettiCanvas) return;
+  if (!confettiCanvas || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
   const ctx = confettiCanvas.getContext("2d");
   const particles = [];
@@ -379,7 +389,7 @@ eggPanel?.addEventListener("click", (event) => {
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key.toLowerCase() === "p" && document.body.dataset.page !== "play") {
+  if (!event.repeat && !event.ctrlKey && !event.metaKey && !event.altKey && event.key.toLowerCase() === "p" && document.body.dataset.page !== "play") {
     openEgg();
   }
 
