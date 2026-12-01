@@ -1,0 +1,3 @@
+(()=>{if(!matchMedia('(hover:hover)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const sel='.project-card,.mini-card,.case-card,.quick-facts,.next-project,.arena-panel';
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest(sel);if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true});})();
